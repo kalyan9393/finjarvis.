@@ -1,0 +1,23 @@
+import React from 'react'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { AppShell } from './components/AppShell'
+import { Dashboard } from './pages/Dashboard'
+import { Insights } from './pages/Insights'
+import { Invoices } from './pages/Invoices'
+import { Transactions } from './pages/Transactions'
+import { Taxes } from './pages/Taxes'
+export function App() {
+  return (
+    <BrowserRouter>
+      <AppShell>
+        <Routes>
+          <Route path="/" element={<Dashboard />} />
+          <Route path="/insights" element={<Insights />} />
+          <Route path="/invoices" element={<Invoices />} />
+          <Route path="/transactions" element={<Transactions />} />
+          <Route path="/taxes" element={<Taxes />} />
+        </Routes>
+      </AppShell>
+    </BrowserRouter>
+  )
+}
